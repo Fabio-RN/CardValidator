@@ -1,0 +1,14 @@
+D:\Programación\C#\Validador_Tarjetas\bin\Debug\net10.0\Validador_Tarjetas.exe
+D:\Programación\C#\Validador_Tarjetas\bin\Debug\net10.0\Validador_Tarjetas.deps.json
+D:\Programación\C#\Validador_Tarjetas\bin\Debug\net10.0\Validador_Tarjetas.runtimeconfig.json
+D:\Programación\C#\Validador_Tarjetas\bin\Debug\net10.0\Validador_Tarjetas.dll
+D:\Programación\C#\Validador_Tarjetas\bin\Debug\net10.0\Validador_Tarjetas.pdb
+D:\Programación\C#\Validador_Tarjetas\obj\Debug\net10.0\Validador_Tarjetas.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programación\C#\Validador_Tarjetas\obj\Debug\net10.0\Validador_Tarjetas.AssemblyInfoInputs.cache
+D:\Programación\C#\Validador_Tarjetas\obj\Debug\net10.0\Validador_Tarjetas.AssemblyInfo.cs
+D:\Programación\C#\Validador_Tarjetas\obj\Debug\net10.0\Validador_Tarjetas.csproj.CoreCompileInputs.cache
+D:\Programación\C#\Validador_Tarjetas\obj\Debug\net10.0\Validador_Tarjetas.dll
+D:\Programación\C#\Validador_Tarjetas\obj\Debug\net10.0\refint\Validador_Tarjetas.dll
+D:\Programación\C#\Validador_Tarjetas\obj\Debug\net10.0\Validador_Tarjetas.pdb
+D:\Programación\C#\Validador_Tarjetas\obj\Debug\net10.0\Validador_Tarjetas.genruntimeconfig.cache
+D:\Programación\C#\Validador_Tarjetas\obj\Debug\net10.0\ref\Validador_Tarjetas.dll

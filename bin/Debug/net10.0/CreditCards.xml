@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--List of Credit Cards-->
+<Cards>
+  <CreditCards>
+    <FirstName>e</FirstName>
+    <LastName>e</LastName>
+    <Age>21</Age>
+    <Id>e</Id>
+    <Address>e</Address>
+    <ZipCode>21</ZipCode>
+    <Country>e</Country>
+    <Phone>12</Phone>
+    <Email>e@g.c</Email>
+    <CardNumber>2737033427388782</CardNumber>
+    <CVV>533</CVV>
+    <PIN>5218</PIN>
+    <Balance>87487</Balance>
+    <ExpirationDate>02/2031</ExpirationDate>
+  </CreditCards>
+</Cards>
